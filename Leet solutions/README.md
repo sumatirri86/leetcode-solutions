@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 2 | 2 | 0 | 0 |
+| 3 | 3 | 0 | 0 |
 
 ## Activity
 
@@ -15,18 +15,18 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 2 |
+| 2026-12-11 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Bit Manipulation | 1 | 50% |
-| Hash Table | 1 | 50% |
-| Linked List | 1 | 50% |
-| Math | 1 | 50% |
-| Recursion | 1 | 50% |
-| Two Pointers | 1 | 50% |
+| Hash Table | 2 | 67% |
+| Linked List | 2 | 67% |
+| Two Pointers | 2 | 67% |
+| Bit Manipulation | 1 | 33% |
+| Math | 1 | 33% |
+| Recursion | 1 | 33% |
 
 ## Topics
 
