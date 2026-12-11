@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-11T09:16:44.932Z",
+  "problems": [
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "Leet solutions/0168-excel-sheet-column-title/",
+      "readmePath": "Leet solutions/0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0168-excel-sheet-column-title.py",
+          "path": "Leet solutions/0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
+          "sha": "4a4cb46ba0dc1092b7d50180b76b8a72b5983ec7",
+          "lastSyncedAt": "2026-12-11T09:16:44.932Z"
+        }
+      ]
+    }
+  ]
+}
