@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 7 | 7 | 0 | 0 |
+| 8 | 8 | 0 | 0 |
 
 ## Activity
 
@@ -16,20 +16,20 @@ Contains topicwise list of solved problems.
 | Date | Problems |
 | --- | ---: |
 | 2026-12-11 | 3 |
-| 2026-12-12 | 4 |
+| 2026-12-12 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Hash Table | 3 | 43% |
-| Linked List | 3 | 43% |
-| Bit Manipulation | 2 | 29% |
-| Math | 2 | 29% |
-| Recursion | 2 | 29% |
-| String | 2 | 29% |
-| Two Pointers | 2 | 29% |
-| Divide and Conquer | 1 | 14% |
+| Linked List | 4 | 50% |
+| Hash Table | 3 | 38% |
+| Recursion | 3 | 38% |
+| Bit Manipulation | 2 | 25% |
+| Math | 2 | 25% |
+| String | 2 | 25% |
+| Two Pointers | 2 | 25% |
+| Divide and Conquer | 1 | 13% |
 
 ## Topics
 
@@ -38,9 +38,9 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 3 |
 | [Math](Topics/math/) | 3 |
-| [Recursion](Topics/recursion/) | 2 |
+| [Recursion](Topics/recursion/) | 3 |
 | [String](Topics/string/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
