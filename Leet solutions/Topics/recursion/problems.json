@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T06:13:16.954Z",
+  "updatedAt": "2026-12-12T17:51:06.969Z",
   "problems": [
+    {
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "problemName": "0203-remove-linked-list-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-linked-list-elements/",
+      "folderPath": "Leet solutions/0203-remove-linked-list-elements/",
+      "readmePath": "Leet solutions/0203-remove-linked-list-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0203-remove-linked-list-elements.py",
+          "path": "Leet solutions/0203-remove-linked-list-elements/0203-remove-linked-list-elements.py",
+          "sha": "4b1d8b0a99fa8c5733917e0079c19863a5de6d91",
+          "lastSyncedAt": "2026-12-12T17:51:06.969Z"
+        }
+      ]
+    },
     {
       "frontendId": "342",
       "title": "Power of Four",
