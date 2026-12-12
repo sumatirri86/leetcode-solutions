@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T09:16:44.932Z",
+  "updatedAt": "2026-12-12T17:48:58.634Z",
   "problems": [
     {
       "frontendId": "168",
@@ -24,6 +24,26 @@
           "path": "Leet solutions/0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
           "sha": "4a4cb46ba0dc1092b7d50180b76b8a72b5983ec7",
           "lastSyncedAt": "2026-12-11T09:16:44.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "Leet solutions/0171-excel-sheet-column-number/",
+      "readmePath": "Leet solutions/0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0171-excel-sheet-column-number.py",
+          "path": "Leet solutions/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
+          "sha": "064323827a751cfd61d7503576b42c85b31a8de9",
+          "lastSyncedAt": "2026-12-12T17:48:58.634Z"
         }
       ]
     },
