@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T09:16:53.532Z",
+  "updatedAt": "2026-12-12T17:57:47.623Z",
   "problems": [
     {
       "frontendId": "160",
@@ -24,6 +24,26 @@
           "path": "Leet solutions/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.py",
           "sha": "0d046ae80fb1e048f31583dedb658e5c02cf4d38",
           "lastSyncedAt": "2026-12-11T09:16:53.532Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "Leet solutions/0205-isomorphic-strings/",
+      "readmePath": "Leet solutions/0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0205-isomorphic-strings.py",
+          "path": "Leet solutions/0205-isomorphic-strings/0205-isomorphic-strings.py",
+          "sha": "9b2a7f850bd3ba7d5b6f4fc3c47b455c47be212e",
+          "lastSyncedAt": "2026-12-12T17:57:47.623Z"
         }
       ]
     }
