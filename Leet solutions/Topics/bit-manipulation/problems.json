@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T06:13:16.954Z",
+  "updatedAt": "2026-12-12T17:49:57.253Z",
   "problems": [
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "Leet solutions/0190-reverse-bits/",
+      "readmePath": "Leet solutions/0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0190-reverse-bits.py",
+          "path": "Leet solutions/0190-reverse-bits/0190-reverse-bits.py",
+          "sha": "d36fb5844490ba8ae4baa5a6a961e0d6098e2d36",
+          "lastSyncedAt": "2026-12-12T17:49:57.253Z"
+        }
+      ]
+    },
     {
       "frontendId": "342",
       "title": "Power of Four",
