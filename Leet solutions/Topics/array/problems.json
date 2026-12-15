@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-15T13:29:23.402Z",
+  "problems": [
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "Leet solutions/0414-third-maximum-number/",
+      "readmePath": "Leet solutions/0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0414-third-maximum-number.py",
+          "path": "Leet solutions/0414-third-maximum-number/0414-third-maximum-number.py",
+          "sha": "8fed17db226ab178334593971e5de60af12345a5",
+          "lastSyncedAt": "2026-12-15T13:29:23.402Z"
+        }
+      ]
+    }
+  ]
+}
