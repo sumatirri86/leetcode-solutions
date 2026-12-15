@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T17:48:58.634Z",
+  "updatedAt": "2026-12-15T13:29:54.699Z",
   "problems": [
     {
       "frontendId": "168",
@@ -64,6 +64,26 @@
           "path": "Leet solutions/0342-power-of-four/0342-power-of-four.py",
           "sha": "aa321827ab084de51235c98a667afeca369ae5c5",
           "lastSyncedAt": "2026-12-11T06:13:16.954Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "415",
+      "title": "Add Strings",
+      "slug": "add-strings",
+      "problemName": "0415-add-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-strings/",
+      "folderPath": "Leet solutions/0415-add-strings/",
+      "readmePath": "Leet solutions/0415-add-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0415-add-strings.py",
+          "path": "Leet solutions/0415-add-strings/0415-add-strings.py",
+          "sha": "5037fe0dbee1f107768bbfc78d1a8eae29b3e334",
+          "lastSyncedAt": "2026-12-15T13:29:54.699Z"
         }
       ]
     }
