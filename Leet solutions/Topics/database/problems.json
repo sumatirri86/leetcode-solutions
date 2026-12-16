@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T16:24:31.590Z",
+  "updatedAt": "2026-12-16T16:24:58.855Z",
   "problems": [
     {
       "frontendId": "175",
@@ -44,6 +44,26 @@
           "path": "Leet solutions/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
           "sha": "0fcc9423c3638fc8e156b7280158dc1631241ba4",
           "lastSyncedAt": "2026-12-16T16:24:31.590Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "182",
+      "title": "Duplicate Emails",
+      "slug": "duplicate-emails",
+      "problemName": "0182-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+      "folderPath": "Leet solutions/0182-duplicate-emails/",
+      "readmePath": "Leet solutions/0182-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0182-duplicate-emails.sql",
+          "path": "Leet solutions/0182-duplicate-emails/0182-duplicate-emails.sql",
+          "sha": "a61d9cf6b785e45f9b220585867ad9ee47f14149",
+          "lastSyncedAt": "2026-12-16T16:24:58.855Z"
         }
       ]
     }
