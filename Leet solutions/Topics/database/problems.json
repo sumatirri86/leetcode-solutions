@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T15:41:19.924Z",
+  "updatedAt": "2026-12-16T16:24:31.590Z",
   "problems": [
     {
       "frontendId": "175",
@@ -24,6 +24,26 @@
           "path": "Leet solutions/0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "26e431fe4e8a9d84d855c0be25658c9ab2844264",
           "lastSyncedAt": "2026-12-15T15:41:19.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "181",
+      "title": "Employees Earning More Than Their Managers",
+      "slug": "employees-earning-more-than-their-managers",
+      "problemName": "0181-employees-earning-more-than-their-managers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/employees-earning-more-than-their-managers/",
+      "folderPath": "Leet solutions/0181-employees-earning-more-than-their-managers/",
+      "readmePath": "Leet solutions/0181-employees-earning-more-than-their-managers/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0181-employees-earning-more-than-their-managers.sql",
+          "path": "Leet solutions/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
+          "sha": "0fcc9423c3638fc8e156b7280158dc1631241ba4",
+          "lastSyncedAt": "2026-12-16T16:24:31.590Z"
         }
       ]
     }
